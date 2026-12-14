@@ -208,6 +208,6 @@ The project shows how modern mobile technology can improve daily life through re
 
 Hi, I'm **Sandiso Maqhajana**, a [your role, e.g. aspiring software developer] passionate about using technology to solve everyday problems.
 
-- 💼 LinkedIn: [sandiso-qhajie](https://linkedin.com/in/sandiso-qhajie)
+- 💼 LinkedIn: [sandiso-qhajie](https://linkedin.com/in/sandisomaqhajana)
 - 🐙 GitHub: [SaChuma](https://github.com/SaChuma)
-- 📧 Email: your.email@example.com
+- 📧 Email: sandisomaqhajana@gmail.com
